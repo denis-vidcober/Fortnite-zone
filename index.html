@@ -284,4 +284,254 @@ svg { display: block; }
   </defs>
 </svg>
 
+  !-- ===== ВЕРХНЯ ПАНЕЛЬ: посилання ведуть до розділів на цій самій сторінці ===== -->
+<nav class="navbar">
+  <div class="logo">FORTNITE<b>ZONE</b></div>
+  <div class="menu">
+    <a href="#home" class="active">Головна</a>
+    <a href="#modes">Режими</a>
+    <a href="#arsenal">Зброя і скіни</a>
+    <a href="#build">Будівництво</a>
+    <a href="#tips">Поради</a>
+  </div>
+</nav>
+
+<!-- ===== ГОЛОВНА ===== -->
+<header id="home" class="hero">
+  <!-- Нерухомий фон: коло шторму, острови, гори, зорі -->
+  <svg class="hero-bg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a855f7"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+      <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#4c1d95"/></linearGradient>
+    </defs>
+    <g fill="#fff"><circle cx="120" cy="110" r="2"/><circle cx="330" cy="60" r="2"/><circle cx="520" cy="130" r="1.5"/><circle cx="760" cy="50" r="2"/><circle cx="1010" cy="100" r="2"/><circle cx="1140" cy="240" r="1.5"/><circle cx="60" cy="330" r="1.5"/></g>
+    <g fill="none" stroke="url(#neon)"><circle cx="840" cy="400" r="170" stroke-width="2"/><circle cx="840" cy="400" r="290" stroke-width="1.5" stroke-dasharray="6 14"/></g>
+    <g stroke="#c084fc" stroke-width="2">
+      <polygon points="60,520 290,520 262,548 88,548" fill="url(#grass)"/><polygon points="88,548 262,548 200,640 150,690 120,620" fill="#1e1b4b" stroke="none"/>
+      <polygon points="930,150 1110,150 1088,174 952,174" fill="url(#grass)"/><polygon points="952,174 1088,174 1030,240 990,270" fill="#1e1b4b" stroke="none"/>
+    </g>
+    <polygon points="0,800 0,710 160,650 320,720 500,640 680,730 860,650 1040,720 1200,660 1200,800" fill="#0b0828"/>
+    <polyline points="0,710 160,650 320,720 500,640 680,730 860,650 1040,720 1200,660" fill="none" stroke="url(#neon)" stroke-width="2"/>
+  </svg>
+
+  <div class="hud-top"><span class="pill">👥 100</span><span class="pill">⏱ 02:30</span></div>
+
+  <div class="hero-grid">
+    <div>
+      <h1>FORTNITE<span>ZONE</span></h1>
+      <p>Приземляйся на острів, збирай зброю, будуй укріплення та стань останнім, хто вистояв. Усе про гру в одному місці.</p>
+      <a class="btn" href="#wheel">Дізнатися більше</a>
+    </div>
+    <div class="hero-art">
+      <svg class="hero-skin" style="--a:#7c3aed;--b:#38bdf8" viewBox="0 0 100 140"><use href="#body"/><use href="#h3"/></svg>
+      <svg class="hero-gun" viewBox="0 0 200 80"><use href="#w-ar"/></svg>
+    </div>
+  </div>
+
+  <!-- Панель як у грі: шкали та слоти (натисни на слот!) -->
+  <div class="hud-bottom">
+    <div class="bars">
+      <div class="hbar" style="--c:#38bdf8"><div><i></i></div>100</div>
+      <div class="hbar" style="--c:#4ade80"><div><i></i></div>100</div>
+    </div>
+    <div class="hotbar">
+      <button class="slot sel" style="--c:#9ca3af"><small>1</small><svg viewBox="0 0 200 80"><use href="#w-pick"/></svg></button>
+      <button class="slot" style="--c:#38bdf8"><small>2</small><svg viewBox="0 0 200 80"><use href="#w-ar"/></svg></button>
+      <button class="slot" style="--c:#a855f7"><small>3</small><svg viewBox="0 0 200 80"><use href="#w-sg"/></svg></button>
+      <button class="slot" style="--c:#4ade80"><small>4</small><svg viewBox="0 0 200 80"><use href="#w-smg"/></svg></button>
+      <button class="slot" style="--c:#fbbf24"><small>5</small><svg viewBox="0 0 200 80"><use href="#w-sn"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== КРУГОВЕ МЕНЮ: натисни на кнопку — і потрапиш у розділ ===== -->
+<section id="wheel" class="wheel-sec">
+  <h2 class="sec-title">Обери розділ</h2>
+  <p class="sec-sub">Натискай на кнопки по колу — і ти одразу перейдеш до потрібного розділу.</p>
+  <nav class="wheel" aria-label="Розділи сайту">
+    <div class="ring r1"></div><div class="ring r2"></div>
+    <a class="hub" href="#home"><b>ZONE</b>нагору</a>
+    <a class="node" href="#modes"   style="--a:0deg;--c:#a855f7"   data-info="Battle Royale, Zero Build, LEGO та Creative."><span>🎮</span>Режими</a>
+    <a class="node" href="#weapons" style="--a:72deg;--c:#38bdf8"  data-info="Штурмова гвинтівка, дробовик, снайперка та інші."><svg viewBox="0 0 200 80"><use href="#w-ar"/></svg>Зброя</a>
+    <a class="node" href="#skins"   style="--a:144deg;--c:#ffd23f" data-info="Герої, кирки, планери та емоції."><span>🧑‍🚀</span>Скіни</a>
+    <a class="node" href="#build"   style="--a:216deg;--c:#4ade80" data-info="Стіни, рампи, дахи й матеріали."><span>🧱</span>Будівництво</a>
+    <a class="node" href="#tips"    style="--a:288deg;--c:#f472b6" data-info="Поради, які допоможуть вижити."><span>💡</span>Поради</a>
+  </nav>
+  <p class="wheel-info" id="wheelInfo">Наведи або натисни на кнопку.</p>
+</section>
+
+<!-- ===== РЕЖИМИ ===== -->
+<section id="modes" class="sec"><div>
+  <h2 class="sec-title">Режими гри</h2>
+  <p class="sec-sub">Обери свій стиль: бої, будівництво, виживання або творчість.</p>
+  <div class="grid">
+    <article class="mode" style="--c:#a855f7"><span class="ico">⚔️</span><h3>Battle Royale</h3>
+      <p>Головний режим: 100 гравців на острові, а залишитися може лише один.</p>
+      <ul><li>Шторм звужує безпечну зону</li><li>Збирай зброю та ресурси</li><li>Грай наодинці або в команді</li></ul></article>
+    <article class="mode" style="--c:#38bdf8"><span class="ico">🛡️</span><h3>Zero Build</h3>
+      <p>Той самий Battle Royale, але без будівництва. Рішають точність і тактика.</p>
+      <ul><li>Користуйся укриттями</li><li>Рухайся швидко</li><li>Добре для новачків</li></ul></article>
+    <article class="mode" style="--c:#6366f1"><span class="ico">🧱</span><h3>LEGO Fortnite</h3>
+      <p>Режим виживання у стилі LEGO: збирай ресурси, будуй дім і досліджуй світ.</p>
+      <ul><li>Створюй власне поселення</li><li>Роби інструменти</li><li>Грай разом з друзями</li></ul></article>
+    <article class="mode" style="--c:#ffd23f"><span class="ico">🛠️</span><h3>Creative</h3>
+      <p>Тут ти дизайнер: створюй власні острови та ігри й ділися ними з іншими.</p>
+      <ul><li>Безліч інструментів</li><li>Власні правила гри</li><li>Ігри від гравців з усього світу</li></ul></article>
+  </div>
+</div></section>
+
+<!-- ===== ЗБРОЯ І СКІНИ ===== -->
+<section id="arsenal" class="sec"><div>
+  <h2 class="sec-title">Зброя і скіни</h2>
+  <p class="sec-sub">Колір рамки показує рідкісність предмета: чим вона вища, тим предмет кращий.</p>
+  <div class="rarity">
+    <span style="--c:#9ca3af">Звичайний</span><span style="--c:#4ade80">Незвичайний</span><span style="--c:#38bdf8">Рідкісний</span>
+    <span style="--c:#a855f7">Епічний</span><span style="--c:#fbbf24">Легендарний</span><span style="--c:#f472b6">Міфічний</span>
+  </div>
+
+  <h3 class="sub-title" id="weapons">Зброя</h3>
+  <div class="grid">
+    <article class="loot" style="--c:#38bdf8"><div class="loot-img"><svg viewBox="0 0 200 80"><use href="#w-ar"/></svg></div>
+      <div class="loot-info"><span class="rar">Рідкісна</span><h3>Штурмова гвинтівка</h3><p>Універсальна зброя для середньої дистанції.</p>
+      <div class="mini">Урон<div class="bar"><i style="--s:.6"></i></div></div><div class="mini">Дальність<div class="bar"><i style="--s:.7"></i></div></div><div class="mini">Швидкість<div class="bar"><i style="--s:.65"></i></div></div></div></article>
+    <article class="loot" style="--c:#a855f7"><div class="loot-img"><svg viewBox="0 0 200 80"><use href="#w-sg"/></svg></div>
+      <div class="loot-info"><span class="rar">Епічний</span><h3>Дробовик</h3><p>Нищівний зблизька, слабкий на відстані.</p>
+      <div class="mini">Урон<div class="bar"><i style="--s:.95"></i></div></div><div class="mini">Дальність<div class="bar"><i style="--s:.2"></i></div></div><div class="mini">Швидкість<div class="bar"><i style="--s:.3"></i></div></div></div></article>
+    <article class="loot" style="--c:#fbbf24"><div class="loot-img"><svg viewBox="0 0 200 80"><use href="#w-sn"/></svg></div>
+      <div class="loot-info"><span class="rar">Легендарна</span><h3>Снайперська гвинтівка</h3><p>Влучає далеко, але потребує точного прицілу.</p>
+      <div class="mini">Урон<div class="bar"><i style="--s:1"></i></div></div><div class="mini">Дальність<div class="bar"><i style="--s:1"></i></div></div><div class="mini">Швидкість<div class="bar"><i style="--s:.1"></i></div></div></div></article>
+    <article class="loot" style="--c:#4ade80"><div class="loot-img"><svg viewBox="0 0 200 80"><use href="#w-smg"/></svg></div>
+      <div class="loot-info"><span class="rar">Незвичайний</span><h3>Пістолет-кулемет</h3><p>Дуже швидко стріляє на короткій дистанції.</p>
+      <div class="mini">Урон<div class="bar"><i style="--s:.4"></i></div></div><div class="mini">Дальність<div class="bar"><i style="--s:.35"></i></div></div><div class="mini">Швидкість<div class="bar"><i style="--s:.95"></i></div></div></div></article>
+  </div>
+  <p class="note">Показники умовні й потрібні лише для порівняння. У грі вони змінюються з оновленнями.</p>
+
+  <h3 class="sub-title" id="skins">Скіни героїв</h3>
+  <div class="grid">
+    <article class="loot" style="--c:#38bdf8;--a:#2563eb;--b:#1e3a8a"><div class="loot-img tall"><svg viewBox="0 0 100 140"><use href="#body"/><use href="#h1"/></svg></div>
+      <div class="loot-info"><span class="rar">Рідкісний</span><h3>Тактик</h3><p>Класичний боєць у шоломі з візором.</p></div></article>
+    <article class="loot" style="--c:#a855f7;--a:#a855f7;--b:#f0abfc"><div class="loot-img tall"><svg viewBox="0 0 100 140"><use href="#body"/><use href="#h2"/></svg></div>
+      <div class="loot-info"><span class="rar">Епічний</span><h3>Кібер-ніндзя</h3><p>Швидкий і непомітний воїн ночі.</p></div></article>
+    <article class="loot" style="--c:#fbbf24;--a:#f59e0b;--b:#38bdf8"><div class="loot-img tall"><svg viewBox="0 0 100 140"><use href="#body"/><use href="#h3"/></svg></div>
+      <div class="loot-info"><span class="rar">Легендарний</span><h3>Космічний рейнджер</h3><p>Мандрівник між планетами.</p></div></article>
+    <article class="loot" style="--c:#4ade80;--a:#475569;--b:#4ade80"><div class="loot-img tall"><svg viewBox="0 0 100 140"><use href="#body"/><use href="#h4"/></svg></div>
+      <div class="loot-info"><span class="rar">Незвичайний</span><h3>Робо-розвідник</h3><p>Залізний помічник з антеною.</p></div></article>
+  </div>
+  <p class="note">Усі герої на цій сторінці намальовані самостійно й не є офіційними скінами гри.</p>
+
+  <h3 class="sub-title">Інша косметика</h3>
+  <div class="grid">
+    <article class="mode" style="--c:#fbbf24"><svg viewBox="0 0 200 80" style="color:#e2e8f0;width:100px;height:40px"><use href="#w-pick"/></svg><h3>Кирка</h3><p>Інструмент для добування ресурсів. Її вигляд можна змінювати.</p></article>
+    <article class="mode" style="--c:#38bdf8"><span class="ico">🪂</span><h3>Планер</h3><p>Із ним ти спускаєшся на острів після стрибка з автобуса.</p></article>
+    <article class="mode" style="--c:#f472b6"><span class="ico">💃</span><h3>Емоції</h3><p>Танці та жести, щоб привітати друзів чи відсвяткувати перемогу.</p></article>
+    <article class="mode" style="--c:#a855f7"><span class="ico">🎒</span><h3>Рюкзак і обгортки</h3><p>Прикраси для спини героя, зброї та транспорту.</p></article>
+  </div>
+</div></section>
+
+<!-- ===== БУДІВНИЦТВО ===== -->
+<section id="build" class="sec"><div>
+  <h2 class="sec-title">Будівництво</h2>
+  <p class="sec-sub">Будівництво — головна особливість Fortnite. Воно захищає від куль і допомагає піднятися вище за ворога.</p>
+  <h3 class="sub-title">Чотири основні деталі</h3>
+  <div class="grid">
+    <article class="mode" style="--c:#d97706"><svg viewBox="0 0 64 64" style="color:#d97706"><use href="#b-wall"/></svg><h3>Стіна</h3><p>Закриває від куль і блокує прохід.</p></article>
+    <article class="mode" style="--c:#94a3b8"><svg viewBox="0 0 64 64" style="color:#94a3b8"><use href="#b-floor"/></svg><h3>Підлога</h3><p>Робить платформу під ногами й закриває провали.</p></article>
+    <article class="mode" style="--c:#38bdf8"><svg viewBox="0 0 64 64" style="color:#38bdf8"><use href="#b-ramp"/></svg><h3>Рампа</h3><p>Похилий схід для швидкого підйому вгору.</p></article>
+    <article class="mode" style="--c:#d97706"><svg viewBox="0 0 64 64" style="color:#d97706"><use href="#b-roof"/></svg><h3>Дах</h3><p>Накриває будівлю й захищає зверху.</p></article>
+  </div>
+
+  <h3 class="sub-title">Матеріали</h3>
+  <div class="mats">
+    <div class="mat" style="--c:#d97706"><h3>🪵 Дерево</h3><div class="bar"><i style="--s:.4"></i></div><small>Будується швидко, але ламається найлегше.</small></div>
+    <div class="mat" style="--c:#94a3b8"><h3>🪨 Камінь</h3><div class="bar"><i style="--s:.7"></i></div><small>Золота середина: міцний і досить швидкий.</small></div>
+    <div class="mat" style="--c:#38bdf8"><h3>🔩 Метал</h3><div class="bar"><i style="--s:1"></i></div><small>Найміцніший, але будується найповільніше.</small></div>
+  </div>
+  <p class="note">Довжина смужки показує міцність матеріалу.</p>
+
+  <h3 class="sub-title">Корисні прийоми</h3>
+  <div class="tips">
+    <div class="tip"><button>Що таке «коробка» (box up)?</button><div class="answer">Швидко збудуй чотири стіни навколо себе, щоб сховатися від ворога та вилікуватися.</div></div>
+    <div class="tip"><button>Що таке рампа-раш?</button><div class="answer">Біжиш на ворога й будуєш рампи перед собою, щоб опинитися вище за нього.</div></div>
+    <div class="tip"><button>Навіщо редагувати споруди?</button><div class="answer">Можна зробити у стіні «двері» або «вікно» й швидко проходити крізь власні будівлі.</div></div>
+  </div>
+</div></section>
+
+<!-- ===== ПОРАДИ ===== -->
+<section id="tips" class="sec"><div>
+  <h2 class="sec-title">Поради новачкам</h2>
+  <p class="sec-sub">Натисни на питання, щоб побачити пораду.</p>
+  <div class="tips">
+    <div class="tip"><button>Де краще приземлятися?</button><div class="answer">Спочатку обирай місця подалі від центру мапи: там менше ворогів, а зброю знайти все одно можна.</div></div>
+    <div class="tip"><button>Що збирати першим?</button><div class="answer">Знайди зброю, потім щити та ліки. Обов'язково збирай ресурси та боєприпаси.</div></div>
+    <div class="tip"><button>Як не потрапити в шторм?</button><div class="answer">Дивись на карту й заздалегідь рухайся до безпечної зони. Не чекай, поки шторм наблизиться.</div></div>
+    <div class="tip"><button>Як навчитися будувати?</button><div class="answer">Потренуйся в режимі Creative: там ніхто не заважає. Почни зі стін і рамп, а далі додай дахи.</div></div>
+    <div class="tip"><button>Чому важливо грати в команді?</button><div class="answer">Спілкуйся з друзями, ділися зброєю та лікуванням. Командна гра часто приводить до перемоги.</div></div>
+    <div class="tip"><button>Як берегти себе під час гри?</button><div class="answer">Роби перерви кожні 40–60 хвилин, пий воду й не грай допізна. Уроки та сон важливіші за гру.</div></div>
+  </div>
+</div></section>
+
+<footer class="footer">FORTNITE ZONE · Fortnite є торговою маркою Epic Games</footer>
+
+<script>
+/* ===== 1. ПЕРЕМИКАННЯ МІЖ ГОЛОВНОЮ ТА РОЗДІЛАМИ ===== */
+const pages = ["modes", "arsenal", "build", "tips"];             // розділи, які відкриваються окремо
+const links = document.querySelectorAll(".menu a");              // посилання верхнього меню
+const mainParts = document.querySelectorAll("#home, #wheel");    // головна: заставка + кругове меню
+
+// Додаємо кнопки «назад» угорі та внизу кожного розділу
+document.querySelectorAll(".sec").forEach(sec => {
+  const bar = document.createElement("div");
+  bar.className = "backbar";
+  bar.innerHTML = '<a class="back" href="#wheel">← До розділів</a><a class="back alt" href="#home">На головну</a>';
+  sec.prepend(bar);                    // кнопки вгорі
+  sec.append(bar.cloneNode(true));     // копія кнопок унизу
+});
+
+// Ця функція дивиться на адресу (#modes, #tips ...) і показує потрібну частину сайту
+function route() {
+  const id = location.hash.slice(1) || "home";
+  const sub = (id === "weapons" || id === "skins");              // підрозділи всередині «Зброя і скіни»
+  const page = sub ? "arsenal" : (pages.includes(id) ? id : null);
+
+  // показуємо лише відкритий розділ, а головну ховаємо (і навпаки)
+  document.querySelectorAll(".sec").forEach(s => s.classList.toggle("open", s.id === page));
+  mainParts.forEach(el => el.hidden = (page !== null));
+
+  // підсвічуємо кнопку у верхньому меню
+  const current = page || "home";
+  links.forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + current));
+
+  // прокручуємо до потрібного місця (без плавності, щоб не смикало)
+  if (sub) document.getElementById(id).scrollIntoView({ behavior: "instant" });
+  else if (!page && id === "wheel") document.getElementById("wheel").scrollIntoView({ behavior: "instant" });
+  else window.scrollTo({ top: 0, behavior: "instant" });
+}
+window.addEventListener("hashchange", route);   // спрацьовує при кожному натисканні на посилання
+route();                                         // і один раз під час відкриття сайту
+
+/* ===== 2. ПОРАДИ: відкриття й закриття ===== */
+document.querySelectorAll(".tip button").forEach(btn => {
+  btn.addEventListener("click", () => btn.parentElement.classList.toggle("open"));
+});
+
+/* ===== 3. СЛОТИ ЗБРОЇ НА ГОЛОВНІЙ ===== */
+const slots = document.querySelectorAll(".slot");
+slots.forEach(sl => sl.addEventListener("click", () => {
+  slots.forEach(x => x.classList.remove("sel"));
+  sl.classList.add("sel");
+}));
+
+/* ===== 4. КРУГОВЕ МЕНЮ: опис розділу при наведенні ===== */
+const info = document.getElementById("wheelInfo");
+document.querySelectorAll(".node").forEach(n => {
+  const text = "<b>" + n.textContent.trim() + ":</b> " + n.dataset.info;
+  const showInfo = () => { info.innerHTML = text; };
+  n.addEventListener("mouseenter", showInfo);
+  n.addEventListener("focus", showInfo);
+});
+</script>
+</body>
+    </html>
+  
+
 <!-- ===== ВЕРХНЯ ПАНЕЛЬ: посилання 
